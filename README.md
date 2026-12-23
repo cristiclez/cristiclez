@@ -18,7 +18,7 @@ flatminima usa datos de mercado. Los demás usan datos ficticios. Todos tienen p
 
 ## Trabajo de Fin de Grado
 
-Comparo los métodos que entrenan redes neuronales y propongo una guía de cuatro preguntas para elegir uno. [Prueba la guía](https://cristinagonzalez.vercel.app/proyectos/tfg) o [lee el resumen de 7 páginas](https://cristinagonzalez.vercel.app/tfg-resumen.pdf).
+Comparo los métodos que entrenan redes neuronales y propongo una guía de cuatro preguntas para elegir uno. [Prueba la guía](https://cristinagonzalez.vercel.app/proyectos/tfg), [lee el resumen](https://cristinagonzalez.vercel.app/tfg-resumen.pdf) o el [trabajo completo](https://cristinagonzalez.vercel.app/tfg-completo.pdf).
 
 ## Premios en equipo, 2026
 

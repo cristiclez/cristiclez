@@ -6,15 +6,18 @@ Estudio Matemáticas en la Universidad de Oviedo y hago prácticas en Banca Corp
 
 ## Proyectos
 
-| Proyecto | Pregunta que responde |
-|---|---|
-| [**flatminima**](https://github.com/cristiclez/flatminima-portfolio-es) | ¿Cuánto puede perder una cartera, y cuánto fiarse de esa cifra? Es mi proyecto principal |
-| [**notas-estructuradas**](https://github.com/cristiclez/notas-estructuradas) | ¿Qué paga una nota Phoenix y cómo se detectan errores en las operaciones? |
-| [**asistencia-futbol**](https://github.com/cristiclez/asistencia-futbol) | ¿Cuánta gente irá al partido? Nació en el VII Merkle Datathon |
-| [**prevision-incidencias**](https://github.com/cristiclez/prevision-incidencias) | ¿Cuántos técnicos hacen falta para atender las incidencias que vienen? |
-| [**prevision-ventas**](https://github.com/cristiclez/prevision-ventas) | ¿Se puede prever el mes siguiente mejor que repitiendo el último? |
+| Proyecto | Pregunta que responde | Código |
+|---|---|---|
+| [**flatminima**](https://cristinagonzalez.vercel.app/proyectos/flatminima) | ¿Cuánto puede perder una cartera, y cuánto fiarse de esa cifra? Es mi proyecto principal | [flatminima-portfolio-es](https://github.com/cristiclez/flatminima-portfolio-es) |
+| [**Notas estructuradas**](https://cristinagonzalez.vercel.app/proyectos/phoenix) | ¿Qué paga una nota Phoenix y cómo se detectan errores en las operaciones? | [notas-estructuradas](https://github.com/cristiclez/notas-estructuradas) |
+| [**Gemelo digital de cubetas (reto COFAS)**](https://cristinagonzalez.vercel.app/proyectos/cubetas) | ¿Cuándo le faltarán cubetas a un almacén? Primer premio en equipo | No es público |
+| [**Asistencia al fútbol (VII Merkle Datathon)**](https://cristinagonzalez.vercel.app/proyectos/asistencia) | ¿Cuánta gente irá al partido? Premio en equipo a la mejor predicción | [asistencia-futbol](https://github.com/cristiclez/asistencia-futbol) |
+| [**Previsión de incidencias**](https://cristinagonzalez.vercel.app/proyectos/incidencias) | ¿Cuántos técnicos hacen falta para atender las incidencias que vienen? | [prevision-incidencias](https://github.com/cristiclez/prevision-incidencias) |
+| [**Previsión de ventas**](https://cristinagonzalez.vercel.app/proyectos/ventas) | ¿Se puede prever el mes siguiente mejor que repitiendo el último? | [prevision-ventas](https://github.com/cristiclez/prevision-ventas) |
 
-flatminima usa datos de mercado. Los demás usan datos ficticios. Todos tienen pruebas automáticas.
+Cada nombre lleva a su página, con gráficos que puedes probar. flatminima usa datos de mercado. En los demás, los datos que se muestran son ficticios o simulados.
+
+**De las prácticas a un proyecto propio.** En ASAC preví el volumen de incidencias informáticas. Ese trabajo es de la empresa y no se publica. A partir de lo que aprendí allí hice [prevision-incidencias](https://github.com/cristiclez/prevision-incidencias), sin sus datos ni su código.
 
 ## Trabajo de Fin de Grado
 
